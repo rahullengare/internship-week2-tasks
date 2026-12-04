@@ -1,0 +1,31 @@
+:root{--bg:#f3f6f9;--card:#fff;--ink:#14213d;--mute:#52607a;--line:#d5dde8;--accent:#0a66c2;--amber:#ff9900}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1420;--card:#141d2d;--ink:#e8eef8;--mute:#9aa8c0;--line:#25324a;--accent:#5aa9f5}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans",system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+header{border-bottom:1px solid var(--line)}
+nav{max-width:860px;margin:auto;padding:16px 20px;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center}
+nav .brand{font-weight:700;margin-right:auto;color:var(--ink);text-decoration:none}
+nav a{text-decoration:none;color:var(--mute);padding:2px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{color:var(--ink);border-color:var(--amber)}
+main{max-width:860px;margin:auto;padding:44px 20px 60px}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 14px;letter-spacing:-.02em}
+h2{font-size:1.35rem;margin:38px 0 10px}
+h3{margin:0 0 4px;font-size:1.1rem}
+p{max-width:68ch}
+.lead{font-size:1.15rem;color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.btn{display:inline-block;padding:9px 18px;border-radius:6px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600}
+.btn.primary{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--amber)}
+.proj{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:6px;padding:18px 20px;margin:16px 0}
+.proj p{margin:6px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 0;padding:0;list-style:none}
+.tags li{font-size:.82rem;padding:2px 10px;border:1px solid var(--line);border-radius:99px;color:var(--mute)}
+ul.plain{padding-left:20px}
+ul.plain li{margin:6px 0}
+table{border-collapse:collapse;width:100%;background:var(--card)}
+th,td{text-align:left;padding:10px 12px;border:1px solid var(--line);vertical-align:top}
+.scroll{overflow-x:auto}
+footer{max-width:860px;margin:auto;padding:20px;border-top:1px solid var(--line);color:var(--mute);font-size:.9rem}

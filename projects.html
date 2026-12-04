@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projects | Rahul Lengare</title><meta name="description" content="Cloud and DevOps projects by Rahul Lengare.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><nav aria-label="Main"><a class="brand" href="index.html">Rahul Lengare</a>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html" aria-current="page">Projects</a>
+<a href="contact.html">Contact</a></nav></header>
+<main><h1>Projects</h1><p class="lead">Cloud and DevOps work, from secure networking to containerized deployments.</p>
+<div class="proj"><h3><a href="https://github.com/rahullengare/skydrop-aws-s3-docker-filesharing-platform">SkyDrop: secure file sharing with QR broadcasting</a></h3><p>A file-sharing platform for seminar halls: a presenter uploads a file and attendees scan a QR code to download it. Includes PIN-protected links, expiry timers (5 min to 24 h), storage quota and JWT authentication. Files live in a private S3 bucket and are served through time-limited pre-signed URLs. The EC2 IAM Role with IMDSv2 gives the container temporary credentials, so nothing is hardcoded, and a 1-day lifecycle rule deletes files to control cost.</p><ul class="tags"><li>AWS</li><li>EC2</li><li>S3</li><li>IAM</li><li>Docker</li><li>Node.js</li><li>MongoDB</li></ul></div>
+<div class="proj"><h3><a href="https://github.com/rahullengare/Three-Tier-Architecture-on-AWS-using-VPC">Three-tier architecture on AWS using VPC</a></h3><p>An enterprise-style network with an isolated public presentation tier, a private application tier, and an Amazon RDS database tier kept off the public internet, built with custom VPCs and subnets.</p><ul class="tags"><li>AWS</li><li>VPC</li><li>RDS</li></ul></div>
+<div class="proj"><h3><a href="https://github.com/rahullengare/Deployment-of-secure-vpc-using-terraform">Secure VPC deployment using Terraform</a></h3><p>Automated, multi-AZ AWS VPC with modular routing and strict security groups. Repeatable, version-controlled, and easy to tear down and rebuild.</p><ul class="tags"><li>Terraform</li><li>AWS</li></ul></div>
+<div class="proj"><h3><a href="https://github.com/rahullengare/Deployed-nodejs-docker-ec2-DynamoDB">Dockerized Node.js app on EC2 with DynamoDB</a></h3><p>A Node.js backend in Docker on EC2 that talks to DynamoDB through an IAM Role, so no access keys appear in code or config.</p><ul class="tags"><li>Docker</li><li>EC2</li><li>IAM</li><li>DynamoDB</li></ul></div>
+<div class="proj"><h3>DayFlow: daily task tracker on Azure</h3><p>Full-stack task tracker built with Node.js and Express. JWT and bcrypt for authentication, hosted on Azure App Service (Linux) with Azure Cosmos DB for MongoDB.</p><ul class="tags"><li>Azure</li><li>Node.js</li><li>Cosmos DB</li></ul></div>
+<div class="proj"><h3>Full-stack to-do app on Render</h3><p>A task management app containerized with Docker, deployed on Render, with MongoDB Atlas for persistent storage.</p><ul class="tags"><li>Docker</li><li>Render</li><li>MongoDB Atlas</li></ul></div>
+</main>
+<footer>© 2026 Rahul Lengare · Pune, India</footer></body></html>
